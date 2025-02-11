@@ -1,4 +1,4 @@
-# Assignment-Starter-Repo-Template
+# Exiting a while loop assignment
 
 TODO: Update the above to your repo name
 
@@ -9,4 +9,5 @@ TODO: Update the above to your repo name
 
 ### Directions - Copy/Pasted from Canvas
 
-TODO
+* Copy your function from Topic 2
+* Modify it to exit the while loop if the user types in ```q``` or ```quit``` or ```exit```
